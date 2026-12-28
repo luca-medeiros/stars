@@ -188,6 +188,7 @@
 - [terraform](#terraform)
 - [testing](#testing)
 - [text-to-speech](#text-to-speech)
+- [tiktok](#tiktok)
 - [trading](#trading)
 - [tui](#tui)
 - [twitter](#twitter)
@@ -1987,6 +1988,10 @@
 ## text-to-speech 
 
 - [myshell-ai/OpenVoice](https://github.com/myshell-ai/OpenVoice) - Instant voice cloning by MIT and MyShell. Audio foundation model.
+
+## tiktok 
+
+- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) - The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 ## trading 
 
